@@ -14,7 +14,52 @@
 
 В этом портфолио представлены мои практические проекты, аналитические исследования, дашборды и финансовые модели, а также методы анализа и инструменты, которые я использую для решения поставленных задач.
 
----
+## ![Проекты и практические работы](./heading-projects.png)
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/inna-analytics/Test">
+        <img src="./project-preview.png" width="100%" alt="Проект 1">
+      </a>
+      <h3>Проект 1</h3>
+      <p>Краткое описание проекта.</p>
+      <a href="https://github.com/inna-analytics/Test"><strong>Посмотреть проект →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="Проект 2">
+      <h3>Проект 2</h3>
+      <p>Краткое описание проекта.</p>
+      <strong>Скоро будет добавлен</strong>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="Проект 3">
+      <h3>Проект 3</h3>
+      <p>Краткое описание проекта.</p>
+      <strong>Скоро будет добавлен</strong>
+    </td>
+  </tr>
+    <tr>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="Проект 4">
+      <h3>Проект 4</h3>
+      <p>Краткое описание проекта.</p>
+      <strong>Скоро будет добавлен</strong>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="Проект 5">
+      <h3>Проект 5</h3>
+      <p>Краткое описание проекта.</p>
+      <strong>Скоро будет добавлен</strong>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="Проект 6">
+      <h3>Проект 6</h3>
+      <p>Краткое описание проекта.</p>
+      <strong>Скоро будет добавлен</strong>
+    </td>
+  </tr>
+</table>
 
 ## ![Навыки](./heading-skills.png)
 ### ![Аналитика данных](./subheading-data.png)
