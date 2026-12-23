@@ -41,12 +41,15 @@
     </td>
   </tr>
     <tr>
-    <td width="33%" valign="top">
-      <img src="./project-preview.png" width="100%" alt="Проект 4">
-      <h3>Проект 4</h3>
-      <p>Краткое описание проекта.</p>
-      <strong>Скоро будет добавлен</strong>
-    </td>
+<td width="33%" valign="top">
+  <a href="https://github.com/inna-analytics/end-to-end-analytics-roi">
+    <img src="./project-4.png" width="100%" alt="Окупаемость сквозной аналитики">
+  </a>
+  <h3>Экономическое обоснование внедрения сквозной аналитики</h3>
+  <p>Автоматизированная финансовая модель расчёта экономического эффекта, ROI, срока окупаемости и анализа чувствительности. Реальный клиентский кейс.</p>
+  <p><b>Excel · Financial Modeling · ROI Analysis</b></p>
+  <a href="https://github.com/inna-analytics/end-to-end-analytics-roi"><strong>Посмотреть проект →</strong></a>
+</td>
     <td width="33%" valign="top">
       <img src="./project-preview.png" width="100%" alt="Проект 5">
       <h3>Проект 5</h3>
