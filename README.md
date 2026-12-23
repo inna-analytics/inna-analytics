@@ -50,12 +50,15 @@
   <p><b>Excel · Financial Modeling · ROI Analysis</b></p>
   <a href="https://github.com/inna-analytics/end-to-end-analytics-roi"><strong>Посмотреть проект →</strong></a>
 </td>
-    <td width="33%" valign="top">
-      <img src="./project-preview.png" width="100%" alt="Проект 5">
-      <h3>Проект 5</h3>
-      <p>Краткое описание проекта.</p>
-      <strong>Скоро будет добавлен</strong>
-    </td>
+<td width="33%" valign="top">
+  <a href="https://github.com/inna-analytics/marketing-channel-profitability-analysis">
+    <img src="./project-5.png" width="100%" alt="Рентабельность маркетинговых каналов">
+  </a>
+  <h3>Анализ эффективности и рентабельности маркетинговых каналов</h3>
+  <p>Автоматизированная финансово-аналитическая модель оценки рентабельности каналов, расчёта порогов безубыточности, анализа распределения бюджета и формирования управленческих рекомендаций. Реальный клиентский кейс.</p>
+  <p><b>Excel · Marketing Analytics · Financial Modeling</b></p>
+  <a href="https://github.com/inna-analytics/marketing-channel-profitability-analysis"><strong>Посмотреть проект →</strong></a>
+</td>
     <td width="33%" valign="top">
       <img src="./project-preview.png" width="100%" alt="Проект 6">
       <h3>Проект 6</h3>
