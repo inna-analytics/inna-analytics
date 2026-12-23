@@ -19,12 +19,13 @@
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/inna-analytics/Test">
-        <img src="./project-preview.png" width="100%" alt="Проект 1">
+      <a href="https://github.com/inna-analytics/advertising-forecast-and-budget-planning">
+        <img src="./project-1.png" width="100%" alt="Прогноз эффективности рекламы">
       </a>
-      <h3>Проект 1</h3>
-      <p>Краткое описание проекта.</p>
-      <a href="https://github.com/inna-analytics/Test"><strong>Посмотреть проект →</strong></a>
+      <h3>Прогноз эффективности рекламы и планирование бюджета</h3>
+      <p>Автоматизированная модель прогнозирования рекламных и финансовых показателей, распределения бюджета, сценарного анализа, оценки рисков и план-факт контроля KPI.</p>
+      <p><b>Excel · Яндекс Директ</b></p>
+      <a href="https://github.com/inna-analytics/advertising-forecast-and-budget-planning"><strong>Посмотреть проект →</strong></a>
     </td>
     <td width="33%" valign="top">
       <img src="./project-preview.png" width="100%" alt="Проект 2">
