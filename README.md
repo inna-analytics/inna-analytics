@@ -28,42 +28,68 @@
       <a href="https://github.com/inna-analytics/advertising-forecast-and-budget-planning"><strong>Посмотреть проект →</strong></a>
     </td>
     <td width="33%" valign="top">
-      <img src="./project-preview.png" width="100%" alt="Проект 2">
-      <h3>Проект 2</h3>
-      <p>Краткое описание проекта.</p>
-      <strong>Скоро будет добавлен</strong>
+      <img src="./project-preview.png" width="100%" alt="Проект Google Colab">
+      <h3>Проект Google Colab</h3>
+      <p>Проект по анализу данных с использованием Python.</p>
+      <p><b>Python · Google Colab</b></p>
+      <img src="https://img.shields.io/badge/Запланирован-64748B?style=flat" alt="Запланирован">
     </td>
     <td width="33%" valign="top">
-      <img src="./project-preview.png" width="100%" alt="Проект 3">
-      <h3>Проект 3</h3>
-      <p>Краткое описание проекта.</p>
-      <strong>Скоро будет добавлен</strong>
+      <img src="./project-preview.png" width="100%" alt="Проект Power BI">
+      <h3>Проект Power BI</h3>
+      <p>Проект по бизнес-аналитике и визуализации данных.</p>
+      <p><b>Power BI</b></p>
+      <img src="https://img.shields.io/badge/Запланирован-64748B?style=flat" alt="Запланирован">
     </td>
   </tr>
-    <tr>
-<td width="33%" valign="top">
-  <a href="https://github.com/inna-analytics/end-to-end-analytics-roi">
-    <img src="./project-4.png" width="100%" alt="Окупаемость сквозной аналитики">
-  </a>
-  <h3>Экономическое обоснование внедрения сквозной аналитики</h3>
-  <p>Автоматизированная финансовая модель расчёта экономического эффекта, ROI, срока окупаемости и анализа чувствительности. Реальный клиентский кейс.</p>
-  <p><b>Excel · Financial Modeling · ROI Analysis</b></p>
-  <a href="https://github.com/inna-analytics/end-to-end-analytics-roi"><strong>Посмотреть проект →</strong></a>
-</td>
-<td width="33%" valign="top">
-  <a href="https://github.com/inna-analytics/marketing-channel-profitability-analysis">
-    <img src="./project-5.png" width="100%" alt="Рентабельность маркетинговых каналов">
-  </a>
-  <h3>Анализ эффективности и рентабельности маркетинговых каналов</h3>
-  <p>Автоматизированная финансово-аналитическая модель оценки рентабельности каналов, расчёта порогов безубыточности, анализа распределения бюджета и формирования управленческих рекомендаций. Реальный клиентский кейс.</p>
-  <p><b>Excel · Marketing Analytics · Financial Modeling</b></p>
-  <a href="https://github.com/inna-analytics/marketing-channel-profitability-analysis"><strong>Посмотреть проект →</strong></a>
-</td>
+  <tr>
     <td width="33%" valign="top">
-      <img src="./project-preview.png" width="100%" alt="Проект 6">
-      <h3>Проект 6</h3>
-      <p>Краткое описание проекта.</p>
-      <strong>Скоро будет добавлен</strong>
+      <a href="https://github.com/inna-analytics/end-to-end-analytics-roi">
+        <img src="./project-4.png" width="100%" alt="Окупаемость сквозной аналитики">
+      </a>
+      <h3>Экономическое обоснование внедрения сквозной аналитики</h3>
+      <p>Автоматизированная финансовая модель расчёта экономического эффекта, ROI, срока окупаемости и анализа чувствительности. Реальный клиентский кейс.</p>
+      <p><b>Excel · Financial Modeling · ROI Analysis</b></p>
+      <a href="https://github.com/inna-analytics/end-to-end-analytics-roi"><strong>Посмотреть проект →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/inna-analytics/marketing-channel-profitability-analysis">
+        <img src="./project-5.png" width="100%" alt="Рентабельность маркетинговых каналов">
+      </a>
+      <h3>Анализ эффективности и рентабельности маркетинговых каналов</h3>
+      <p>Автоматизированная финансово-аналитическая модель оценки рентабельности каналов, расчёта порогов безубыточности, анализа распределения бюджета и формирования управленческих рекомендаций. Реальный клиентский кейс.</p>
+      <p><b>Excel · Marketing Analytics · Financial Modeling</b></p>
+      <a href="https://github.com/inna-analytics/marketing-channel-profitability-analysis"><strong>Посмотреть проект →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="SaaS Revenue & Cohort Analytics">
+      <h3>SaaS Revenue & Cohort Analytics</h3>
+      <p>Анализ монетизации SaaS-продуктов, динамики доходов, платёжной активности пользователей и когорт.</p>
+      <p><b>Tableau · Revenue Analytics · Cohort Analysis</b></p>
+      <img src="https://img.shields.io/badge/Запланирован-64748B?style=flat" alt="Запланирован">
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="Onboarding Funnel Analytics">
+      <h3>Onboarding Funnel Analytics</h3>
+      <p>Анализ пользовательской воронки, конверсий, точек потери пользователей и времени прохождения этапов онбординга.</p>
+      <p><b>Tableau · Product Analytics · Funnel Analysis</b></p>
+      <img src="https://img.shields.io/badge/Запланирован-64748B?style=flat" alt="Запланирован">
+    </td>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="Mobile Game Activity Analytics">
+      <h3>Mobile Game Activity Analytics</h3>
+      <p>Анализ активности и вовлечённости игроков, игровых механик, динамики аудитории и пользовательских сегментов.</p>
+      <p><b>Tableau · Game Analytics · User Engagement</b></p>
+      <img src="https://img.shields.io/badge/Запланирован-64748B?style=flat" alt="Запланирован">
+    </td>
+    <td width="33%" valign="top">
+      <img src="./project-preview.png" width="100%" alt="Delivery Performance Analytics">
+      <h3>Delivery Performance Analytics</h3>
+      <p>Анализ сроков обработки и отправки заказов, способов доставки и географических различий.</p>
+      <p><b>Tableau · Operational Analytics · Logistics</b></p>
+      <img src="https://img.shields.io/badge/Запланирован-64748B?style=flat" alt="Запланирован">
     </td>
   </tr>
 </table>
