@@ -61,13 +61,16 @@
       <p><b>Excel · Marketing Analytics · Financial Modeling</b></p>
       <a href="https://github.com/inna-analytics/marketing-channel-profitability-analysis"><strong>Посмотреть проект →</strong></a>
     </td>
-    <td width="33%" valign="top">
-      <img src="./project-preview.png" width="100%" alt="SaaS Revenue & Cohort Analytics">
-      <h3>SaaS Revenue & Cohort Analytics</h3>
-      <p>Анализ монетизации SaaS-продуктов, динамики доходов, платёжной активности пользователей и когорт.</p>
-      <p><b>Tableau · Revenue Analytics · Cohort Analysis</b></p>
-      <img src="https://img.shields.io/badge/Запланирован-64748B?style=flat" alt="Запланирован">
-    </td>
+<td width="33%" valign="top">
+  <a href="https://github.com/inna-analytics/saas-revenue-analytics">
+    <img src="./saas-revenue-analytics.png" width="100%" alt="SaaS Revenue Analytics">
+  </a>
+  <h3>Анализ выручки, монетизации и удержания SaaS-клиентов</h3>
+  <p>Интерактивные дашборды для анализа выручки, монетизации и удержания SaaS-клиентов на основе 123 тыс. платежных записей. Анализ ARPPU, региональной структуры, новых и возвращающихся пользователей и 30-дневных когорт.</p>
+  <p><b>Tableau · SaaS Analytics · Cohort Analysis</b></p>
+  <a href="https://github.com/inna-analytics/saas-revenue-analytics"><strong>Посмотреть проект →</strong></a>
+</td>
+
   </tr>
   <tr>
     <td width="33%" valign="top">
